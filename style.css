@@ -100,3 +100,17 @@ footer{max-width:1280px;margin:auto;padding:40px 24px 60px;color:var(--mut);font
   .stat{flex:1;min-width:90px;padding:12px 14px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+
+.ad-container {
+    width: 100%;
+    max-width: 900px;
+    min-height: 100px;
+    margin: 35px auto;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
